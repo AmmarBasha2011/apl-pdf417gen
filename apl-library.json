@@ -3,7 +3,7 @@
  "package": "pdf417gen",
  "version": "1.0.0",
  "title": "مكتبة pdf417gen للغة APL",
- "description": "مكتبة pdf417gen للغة APL. كلمات عربية للغة APL تلف حزمة pdf417gen.",
+ "description": "توليد باركود PDF417 بأسماء عربية: الترميز والتصحيح والرسم.",
  "entry": "pdf417gen_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
